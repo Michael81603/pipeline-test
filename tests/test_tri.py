@@ -16,8 +16,3 @@ def test_tri_deja_trie():
 def test_tri_inverse():
     assert tri_inverse([3, 1, 2]) == [3, 2, 1]
 
-# ❌ Test qui va ECHOUER exprès (pour la démo)
-def test_echec_demo():
-    assert tri_bulles([5, 3, 1]) == [1, 3, 5]  # ✅ correct
-    # Décommente la ligne suivante pour montrer un échec :
-    assert tri_bulles([5, 3, 1]) == [5, 3, 1] 
