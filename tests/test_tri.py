@@ -20,4 +20,4 @@ def test_tri_inverse():
 def test_echec_demo():
     assert tri_bulles([5, 3, 1]) == [1, 3, 5]  # ✅ correct
     # Décommente la ligne suivante pour montrer un échec :
-    # assert tri_bulles([5, 3, 1]) == [5, 3, 1]  # ❌ faux exprès
+    assert tri_bulles([5, 3, 1]) == [5, 3, 1] 
