@@ -2,4 +2,4 @@ function addition(a, b) {
     return a + b;
 }
 
-module.exports = additio;
+module.exports = addition;
